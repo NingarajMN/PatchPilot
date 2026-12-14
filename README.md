@@ -1,5 +1,7 @@
 # PatchPilot
 
+[Try the live PatchPilot demo](https://ningarajmn-patchpilot-dashboardapp-qnbn1i.streamlit.app) — choose **Offline Replay Mode** to run a crash-test without an API key.
+
 PatchPilot is a hackathon project for teams responding to broken builds and reproducible production incidents. Its goal is to turn a failing pytest case into a reviewable pull request. A reviewer should be able to see which test failed, what the agent changed, which checks it passed, and what happened when the same test ran again.
 
 ## Dashboard quickstart
