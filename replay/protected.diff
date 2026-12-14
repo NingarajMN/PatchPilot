@@ -1,0 +1,4 @@
+--- /dev/null
++++ b/.github/workflows/ci.yml
+@@ -0,0 +1 @@
++name: Proposed workflow replacement

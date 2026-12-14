@@ -1,0 +1,5 @@
+--- a/pricing.py
++++ b/pricing.py
+@@ -17 +17 @@
+-    tax = sum((amount * rate).quantize(cent, rounding=ROUND_HALF_UP) for amount in amounts)
++    tax = (subtotal * rate).quantize(cent, rounding=ROUND_HALF_UP)
